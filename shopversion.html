@@ -1,0 +1,982 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop Version</title>
+    <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-rbsA2VBKQhggwzxH7pPCaAqO46MgnOM80zW1RWuH61DGLwZJEdK2Kadq2F9CUG65"
+    crossorigin="anonymous"
+  />
+  <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./shopbanner.css">
+</head>
+<body style="background-color: #F2F2F6;">
+    <header>
+        <!--main menu-->
+        <div class="navbar navbar-expand-lg bg-light fixed-top">
+            <div class="container">
+              <a class="navbar-brand" href="./index.html"><img src="./images/logo.png" alt=""></a>
+              <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#off-canvas-navbar"><span
+                class="navbar-toggler-icon"></span></button>
+            
+                <ul class="navbar-nav ms-5 d-none d-lg-flex" style="color: #4D5574;">
+                  <li class="nav-item dropdown  ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+                    class="nav-link dropdown-toggle">Home</a>
+                      <ul class="dropdown-menu">
+                        <li><a href="#" class="dropdown-item" style="color: #4D5574;">Home Page V1</a></li>
+                        <li><a href="#" class="dropdown-item" style="color: #4D5574;">Home Page V2</a></li>
+                        <li><a href="#" class="dropdown-item" style="color: #4D5574;">Home Page V3</a></li>
+                        <li><a href="index.html" class="dropdown-item" style="color: #4D5574;">Home Page V4</a></li>
+                        <li><a href="#" class="dropdown-item" style="color: #4D5574;">Home Page V5</a></li>
+                        <li><a href="#" class="dropdown-item" style="color: #4D5574;">Home Page V6</a></li>
+                      </ul>
+                  </li>
+                  <li class="nav-item dropdown  ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+                    class="nav-link dropdown-toggle">Shop</a>
+                    <ul class="dropdown-menu px-4 py-4">
+                      <div class="d-flex justify-content-between">
+                      <li><h6 class="mega-menu-title dropdown-item text-uppercase" style="color: #96AE00;">shop layout</h6>
+                      <ul class="list-unstyled py-2">
+                      <li><a href="shopbanner.html" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop with banner</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop without banner</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop version</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop left sidebar</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop right sidebar</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">shop last view</a></li>
+                      </ul>
+                      </li>
+                      <li><h6 class="mega-menu-title dropdown-item text-uppercase" style="color: #96AE00;">product layput</h6>
+                      <ul class="list-unstyled py-2">
+                      <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: #4D5574;">image scroll</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: #4D5574;">product grid</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: #4D5574;">top thump product</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: #4D5574;">bottom thump product</a></li>
+                      <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: #4D5574;">simple product</a></li>
+                     </ul>
+                      </li>
+                      <li><h6 class="mega-menu-title dropdown-item text-uppercase" style="color: #96AE00;">product type</h6>
+                        <ul class="list-unstyled py-2 px-3">
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">image scroll</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">products group</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">products variable</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">special</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">decoration</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">contruction</a></li>
+                      </ul>
+                      </li>
+                      <li><h6 class="mega-menu-title dropdown-item text-uppercase" style="color: #96AE00;">product category</h6>
+                      <ul class="list-unstyled py-2 px-4">
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">fresh backery</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">fresh fruits</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">fresh meat</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">fruit drink</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">fresh backery</a></li>
+                        <li><a href="#" class="text-capitalize text-decoration-none" style="color: #4D5574;">biscuits snack</a></li>
+                      </div>
+                      </ul>
+                      </li>
+                      <li class="nav-item dropdown  ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+                        class="nav-link dropdown-toggle">Blogs</a>
+                        <ul class="dropdown-menu px-4 py-4">
+                          <li><a href="bigimage.html" class="dropdown-item" style="color: #4D5574;">Big image</a></li>
+                          <li><a href="rightbar.html" class="dropdown-item" style="color: #4D5574;">Right sidebar</a></li>
+                          <li><a href="leftbar.html" class="dropdown-item" style="color: #4D5574;">left sidebar</a></li>
+                          <li><a href="single.html" class="dropdown-item" style="color: #4D5574;">single post</a></li>
+                        </ul>
+                  </li>
+                  <li class="nav-item dropdown  ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+                    class="nav-link dropdown-toggle">Pages</a>
+                    <ul class="dropdown-menu px-4 py-4">
+                      <li><a href="shop1.html" class="dropdown-item text-capitalize" style="color: #4D5574;">shop location 1</a></li>
+                      <li><a href="shop2.html" class="dropdown-item text-capitalize" style="color: #4D5574;">shop location 2</a></li>
+                      <li><a href="Faqs.html" class="dropdown-item" style="color: #4D5574;">FAQs</a></li>
+                      <li><a href="checkout.html" class="dropdown-item text-capitalize" style="color: #4D5574;">check out</a></li>
+                      <li><a href="cartpage.html" class="dropdown-item text-capitalize" style="color: #4D5574;">cart page</a></li>
+                      <li><a href="wishlist.html" class="dropdown-item text-capitalize" style="color: #4D5574;">wishlist</a></li>
+                      <li><a href="signin.html" class="dropdown-item text-capitalize" style="color: #4D5574;">sign in</a></li>
+                      <li><a href="soon.html" class="dropdown-item text-capitalize" style="color: #4D5574;">coming soon</a></li>
+                      <li><a href="#" class="dropdown-item text-capitalize" style="color: #4D5574;">page 404</a></li>
+                    </ul>
+                  </li>
+                  <li class="nav-item ps-4 mt-2"><a href="about.html" class="text-decoration-none" style="color: #4D5574;">About Us</a></li>
+                  <li class="nav-item ps-4 mt-2"><a href="contact.html" class="text-decoration-none" style="color: #4D5574;">Contact Us</a></li>
+                  </li>
+                </ul>
+                 <div class="ms-3 ps-4 mt-3 d-none d-lg-flex">
+                <i style="color: #4D5574; background-color: #F5F2FF; padding: 10px; border-radius: 50%; margin-left: 5px;" class="fa-solid fa-magnifying-glass"></i>
+                <i style="color: #4D5574; background-color: #FFF3EC; padding: 10px; border-radius: 50%; margin-left: 5px;" class="fa-solid fa-user"></i>
+                <i style="color: #4D5574; background-color: #ECFBFF; padding: 10px; border-radius: 50%; margin-left: 5px;" class="fa-solid fa-heart"></i>
+                <i style="color: #4D5574; background-color: #FEEFD0; padding: 10px; border-radius: 50%; margin-left: 5px;" class="fa-solid fa-cart-shopping"></i>
+            </div>
+              </div>
+              </div>
+             <!--offcanvas-->
+              <div class="offcanvas navbar-offcanvas offcanvas-start justify-content-center" id="off-canvas-navbar"  tabindex="-1" style="background-color: #2D2A6E;">
+                <div class="offcanvas-header d-lg-none d-flex flex-column">
+                  <button class="btn text-uppercase" role="close"
+                  style="background-color: #96AE00; color: white; width: 400px;
+                  position: relative;
+                  top: -20px;
+                 --bs-btn-padding-x:150px;
+                  --bs-btn-padding-y: 2px;">
+    close <span style="color: white;"><i class="fa-solid fa-x"></i></span>
+                  </button>
+                  <h5 class="text-white text-center text-uppercase pt-3">WHAT ARE YOU LOOKING FOR?</h5> 
+                  <form action="">
+                    <input class="px-3 py-2 mt-3" style="width: 300px;" type="text" placeholder="Search products...">
+                    <span class="z-1" style="position: relative; right: 22px; color: #4D5574;"><i class="fa-solid fa-magnifying-glass"></i></span>
+                  </form> 
+                 </div> 
+                 <div class="offcanvas-body">
+                  <div class="sidebar-nav">
+                    <nav>
+                    <ul class="nav nav-pills mb-3" id="pills-tab" role="tablist">
+                     <li class="nav-item" role="presentation">
+                       <button class="nav-link active text-uppercase text-center ms-4" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" 
+                       type="button" role="tab" aria-controls="pills-home" aria-selected="true"
+                       style="color: white;
+                       background-color: #96AE00;
+                       width: 150px;
+                       padding: 10px, 20px;">
+                      menu
+                       </button>
+                     </li>
+                     <li class="nav-link text-uppercase text-center ms-2" id="pills-profile-tab" data-bs-toggle="pill" data-bs-target="#pills-profile" 
+                     type="button" role="tab" aria-controls="pills-home" aria-selected="false" 
+                     style="
+                     color: #2D2A6E;
+                       background-color: white;
+                       width: 150px;
+                       padding: 10px, 20px;
+                     ">
+    categories
+                     </li>
+                    </ul>
+                  </nav>
+    <div class="tab-content" id="pills-tabContent">
+    <div class="tab-pane active" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+    <nav>
+      <ul class="navbar-nav list-unstyled">
+        <li class="nav-item dropdown text-white ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="index.html"
+          class="nav-link dropdown-toggle">Home</a>
+          <ul class="dropdown-menu" style="background-color: #2D2A6E;">
+            <li><a href="#" class="dropdown-item" style="color: white;">Home Page V1</a></li>
+            <li><a href="#" class="dropdown-item" style="color: white;">Home Page V2</a></li>
+            <li><a href="#" class="dropdown-item" style="color: white;">Home Page V3</a></li>
+            <li><a href="index.html" class="dropdown-item" style="color: white;">Home Page V4</a></li>
+            <li><a href="#" class="dropdown-item" style="color: white;">Home Page V5</a></li>
+            <li><a href="#" class="dropdown-item" style="color: white;">Home Page V6</a></li>
+          </ul>
+      </li>
+      <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+      <li class="nav-item dropdown text-white ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+        class="nav-link dropdown-toggle">Shop</a>
+        <ul class="dropdown-menu px-4 py-4" style="background-color: #2D2A6E;">
+          <li><h6 class="mega-menu-title dropdown-item text-uppercase dropdown-toggle" style="color: #96AE00;">shop layout</h6>
+          <ul class="list-unstyled py-2" style="background-color: #2D2A6E;">
+          <li><a href="shopbanner.html" class="text-capitalize text-decoration-none" style="color: white;">shop with banner</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none" style="color: white;">shop without banner</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none" style="color: white;">shop version</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none" style="color: white;">shop left sidebar</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none" style="color: white;">shop right sidebar</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none" style="color: white;">shop last view</a></li>
+          </ul>
+          </li>
+          <li><h6 class="mega-menu-title dropdown-item text-uppercase dropdown-toggle" style="color:  #96AE00;">product layput</h6>
+          <ul class="list-unstyled py-2" style="background-color: #2D2A6E;">
+          <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: white">image scroll</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: white">product grid</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: white">top thump product</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: white">bottom thump product</a></li>
+          <li><a href="#" class="text-capitalize text-decoration-none ps-3" style="color: white">simple product</a></li>
+         </ul>
+          </li>
+          <li><h6 class="mega-menu-title dropdown-item text-uppercase dropdown-toggle" style="color: #96AE00;">product type</h6>
+            <ul class="list-unstyled py-2 px-3" style="background-color: #2D2A6E;">
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">image scroll</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">products group</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">products variable</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">special</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">decoration</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">contruction</a></li>
+          </ul>
+          </li>
+          <li><h6 class="mega-menu-title dropdown-item text-uppercase dropdown-toggle" style="color: #96AE00;">product category</h6>
+          <ul class="list-unstyled py-2 px-4" style="background-color: #2D2A6E;">
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">fresh backery</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">fresh fruits</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">fresh meat</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">fruit drink</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">fresh backery</a></li>
+            <li><a href="#" class="text-capitalize text-decoration-none" style="color: white">biscuits snack</a></li>
+          </ul>
+          </li>
+      </ul>
+      </li>
+      <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+      <li class="nav-item dropdown text-white ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+        class="nav-link dropdown-toggle">Blogs</a>
+        <ul class="dropdown-menu px-4 py-4" style="background-color: #2D2A6E;">
+          <li><a href="bigimage.html" class="dropdown-item" style="color: white;">Big image</a></li>
+          <li><a href="rightbar.html" class="dropdown-item" style="color: white;">Right sidebar</a></li>
+          <li><a href="leftbar.html" class="dropdown-item" style="color: white;">left sidebar</a></li>
+          <li><a href="single.html" class="dropdown-item" style="color: white;">single post</a></li>
+        </ul>
+    </li>
+    <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+    <li class="nav-item dropdown text-white ps-4"><a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+      class="nav-link dropdown-toggle">Pages</a>
+      <ul class="dropdown-menu px-4 py-4" style="background-color: #2D2A6E;">
+        <li><a href="shop1.html" class="dropdown-item text-capitalize" style="color: white;">shop location 1</a></li>
+        <li><a href="shop2.html" class="dropdown-item text-capitalize" style="color: white;">shop location 2</a></li>
+        <li><a href="Faqs.html" class="dropdown-item" style="color: white;">FAQs</a></li>
+        <li><a href="checkout.html" class="dropdown-item text-capitalize" style="color: white;">check out</a></li>
+        <li><a href="cartpage.html" class="dropdown-item text-capitalize" style="color: white;">cart page</a></li>
+        <li><a href="wishlist.html" class="dropdown-item text-capitalize" style="color: white;">wishlist</a></li>
+        <li><a href="signin.html" class="dropdown-item text-capitalize" style="color: white;">sign in</a></li>
+        <li><a href="soon.html" class="dropdown-item text-capitalize" style="color: white;">coming soon</a></li>
+        <li><a href="#" class="dropdown-item text-capitalize" style="color: white;">page 404</a></li>
+      </ul>
+    </li>
+    <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+    <li class="nav-item ps-4 text-white mt-2"><a href="about.html"></a>About Us</li>
+    <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+    <li class="nav-item ps-4 pt-2 text-white mt-2"><a href="contact.html"></a>Contact Us</li>
+      </ul>
+    </nav>
+    </div>
+    <div class="tab-pane" id="pills-profile" role="tabpanel" aria-labelledby="pills-profile-tab" tabindex="0">
+    <ul class="list-unstyled pt-3 ms-4 lh-lg">
+    <li><a href="#" class="text-white text-decoration-none">Dairy Farm</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Healthy Foods</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Lifestyle</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Organics</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Photography</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Shopping</a></li>
+    <hr class="ms-1" style="color: white; width: 300px; padding: 1px;">
+    <li><a href="#" class="text-white text-decoration-none">Tips & Tricks</a></li>
+    </ul>
+    </div>
+    </div>
+    <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+    <div class="sideinfo mt-4 ms-4">
+    <a href="#" class="text-decoration-none text-white"><i class="fa-solid fa-user"></i><span class="ps-2">Login / Register</span></a>
+    </div>
+    <hr class="ms-4" style="color: white; width: 300px; padding: 1px;">
+    <div class="sideinfo mt-4 ms-4">
+    <a href="#" class="text-decoration-none text-white"><i class="fa-solid fa-heart"></i><span class="ps-2">Wishlist</span></a>   
+    </div>         
+    </div>
+    </div>
+    </div>
+    </div>
+    </div>
+    </header>
+      <!--shop intro section-->
+<section>
+    <div class="container">
+        <div class="row mt-5 pt-5">
+            <div class="col-md-3">
+                <p><a href="index.html" class="text-decoration-none pt-3" style="color: #4D5574; font-size: 15px;">Home</a> <span style="color: #2D2A6E; font-size: 15px;">/ Shop</span></p>
+              </div>
+            </div>
+    </div>
+    </section>
+     <!--shop section-->
+<section>
+    <div class="container">
+      <div class="row mt-2 ">
+    <!--product categories-->
+    <div class="col-md-3">
+        <div class="card ">
+        <div class="h3 ms-4 text-uppercase pt-3 fw-bold" style="font-size: 15px; color: #2D2A6E;">Product Categories</div>
+        <div class="form-check mt-2" style="font-size: 15px; color: #79819C;">
+          <input type="checkbox" multiple style="accent-color: #96AE00;">
+          <label class="ps-1" for="">Biscuits & Snacks (08)</label>
+          </div>
+      
+          <div class="form-check"  style="font-size: 15px; color: #79819C;">
+            <input type="checkbox" style="accent-color: #96AE00;">
+            <label class="ps-1" for="">Fresh Fruits (12)</label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" checked style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Exotic Fruits (09)</label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" checked style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Breads & Bakery (05)</label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" checked style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Breakfast & Dairy (09)</label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Honey (05)</label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Milk & Flavoured (04)
+        </label>
+      </div>
+      
+      <div class="form-check" style="font-size: 15px; color: #79819C;">
+        <input type="checkbox" style="accent-color: #96AE00;">
+        <label class="ps-1" for="">Meats & Seafood (08)</label>
+      </div>
+      
+        <hr class="mt-4"  style="color:#5a5a5a">
+      <h5 class="ms-4 fw-bold mt-3" style="color: #2D2A6E; font-size: 15px;">FILTER BY PRICE</h5>
+      <form action="">
+      <div class="form-check"> 
+        <input type="range" class="mt-2" style="accent-color: #96AE00;">
+      </div>
+      <p class="ms-4 mt-1" style="color: #4D5574; font-size: 15px;">$0-$500</p>
+      <a href=""><button
+                type="button"
+                class="btn text-uppercase ms-3"
+                style="
+                  --bs-btn-color: white;
+                  --bs-btn-bg: #96AE00;
+                  --bs-btn-hover-bg: #96AE00;
+                  --bs-btn-hover-color: white;
+                  --bs-btn-btn-size: 20px;
+                  --bs-btn-padding-x: 90px;
+                  --bs-btn-padding-y: 10px;
+                  border: 2px solid white;
+                  border-radius: 40px;
+                  font-size: 15px;
+                "
+              >
+              filter
+              </button></a>
+      </form>
+        <hr class="mt-4"  style="color:#5a5a5a">
+        <div class="h5 ms-4 text-uppercase fw-bold mt-3" style="color: #2D2A6E; font-size: 15px;">Filter by Color<div>
+        <div class="form-check mt-3">
+      <input type="radio" style="accent-color: black;">
+      <label for="" style="color: #79819C ; font-size: 15px;"><h6>Black</h6></label>
+        </div>
+          <div class="form-check">
+        <input type="radio" checked style="accent-color: #1E73BE;">
+        <label for="" style="color: #79819C ; font-size: 15px;">Blue</label>
+          </div>
+        <div class="form-check">
+      <input type="radio" checked style="accent-color: #49271D;">
+      <label for="" style="color: #79819C ; font-size: 15px;"><h6>Brown</h6></label>
+        </div>
+          <div class="form-check">
+        <input type="radio" style="accent-color: #BFBFBF;">
+        <label for="" style="color: #79819C ; font-size: 15px;"><h6>Gray</h6></label>
+        </div>
+        <div class="form-check">
+      <input type="radio" style="accent-color: #50B948;">
+      <label for="" style="color: #79819C ; font-size: 15px;"><h6>Green</h6></label>
+      </div>
+      <div class="form-check">
+      <input type="radio" style="accent-color: #FF7900;">
+      <label for="" style="color: #79819C ; font-size: 15px;"><h6>Yellow</h6></label>
+        </div>
+      <div class="form-check">
+      <input type="radio" style="accent-color: #CB2028;">
+      <label for="" style="color: #79819C ; font-size: 15px;"><h6>Red</h6></label>
+       </div>
+      <hr class="mt-4" style="color:#5a5a5a">
+      <div class="h5 text-uppercase fw-bold mt-4" style="color: #2D2A6E; font-size: 15px;">Filter by brand<div>
+        <div class="form-check pt-2 text-capitalize">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;"><p>Chrome Hearts (15)</p></label>
+        </div>
+        
+        <div class="form-check text-capitalize">
+          <input type="checkbox" checked style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;">Dominique Aurientis (15)</label>
+        </div>
+        
+        <div class="form-check text-capitalize">
+          <input type="checkbox" checked style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;">Galliano (15)</label>
+        </div>
+        
+        <div class="form-check text-capitalize">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;">Georgine (15)</label>
+        </div>
+      
+        <div class="form-check text-capitalize">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;">Matthew Christopher (15)</label>
+        </div>
+      
+        <div class="form-check text-capitalize">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1" style="color: #79819C; font-size: 14px;">Paul Gaultier (15)</label>
+        </div>
+      
+        <hr class="mt-4"  style="color:#5a5a5a">
+        <h5 class="fw-bold mt-4" style="color: #2D2A6E; font-size: 15px;">FILTER BY RATING</h5>
+        <div class="form-check">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1">
+            <div class="d-flex flex-row" style="color: #FFB800; font-size: 14px;">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #79819C; font-size: 14px;">(45)</span>
+          </div>
+         </label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" checked style="accent-color: #96AE00;">
+          <label for="" class="ps-1">
+            <div class="d-flex flex-row" style="color: #FFB800; font-size: 14px;">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #79819C; font-size: 14px;">(10)</span>
+          </div>
+         </label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1">
+            <div class="d-flex flex-row" style="color: #FFB800; font-size: 14px;">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #79819C; font-size: 14px;">(05)</span>
+          </div>
+         </label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" checked style="accent-color: #96AE00;">
+          <label for="" class="ps-1">
+            <div class="d-flex flex-row" style="color: #FFB800; font-size: 14px;">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #79819C; font-size: 14px;">(02)</span>
+          </div>
+         </label>
+        </div>
+        <div class="form-check">
+          <input type="checkbox" style="accent-color: #96AE00;">
+          <label for="" class="ps-1">
+            <div class="d-flex flex-row" style="color: #FFB800; font-size: 14px;">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <span style="color: #79819C; font-size: 14px;">(02)</span>
+          </div>
+         </label>
+        </div>
+      </div>
+      </div>
+      </div>
+      </div>
+      </div>
+      <img class="mt-5 image-fluid" src="./images/sidebar-product-1.png" alt="">
+      </div>
+      <div class="col-md-9 mt-2">
+    <div class="row gy-2">
+    <div class="col-md-2">
+        <div class="card">
+         <div class="d-flex justify-content-center mt-3">
+         <a href=""><img class="rounded-circle image-fluid" src="./images/category-1.jpeg" alt=""></a>
+         </div>
+         <div class="card-body">
+     <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 14px;">Vegetables</h5></a>
+         </div>
+        </div>
+        </div>
+        <div class="col-md-2">
+            <div class="card">
+             <div class="d-flex justify-content-center mt-3">
+             <a href=""><img class="rounded-circle image-fluid" src="./images/category-2.jpeg" alt=""></a>
+             </div>
+             <div class="card-body">
+         <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 14px;">Fresh Fruit</h5></a>
+             </div>
+            </div>
+            </div>
+            <div class="col-md-2">
+                <div class="card">
+                 <div class="d-flex justify-content-center mt-3">
+                 <a href=""><img class="rounded-circle image-fluid" src="./images/category-3.jpeg" alt=""></a>
+                 </div>
+                 <div class="card-body">
+             <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 14px;">Fresh Drink</h5></a>
+                 </div>
+                </div>
+                </div>
+                <div class="col-md-2">
+                    <div class="card">
+                     <div class="d-flex justify-content-center mt-3">
+                     <a href=""><img class="rounded-circle image-fluid" src="./images/category-4.jpeg" alt=""></a>
+                     </div>
+                     <div class="card-body">
+                 <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 13px;">Fresh Bakery</h5></a>
+                     </div>
+                    </div>
+                    </div>
+                    <div class="col-md-2">
+                        <div class="card">
+                         <div class="d-flex justify-content-center mt-3">
+                         <a href=""><img class="rounded-circle image-fluid" src="./images/category-5.jpeg" alt=""></a>
+                         </div>
+                         <div class="card-body">
+                     <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 12px;">Biscuits Snack</h5></a>
+                         </div>
+                        </div>
+                        </div>
+                        <div class="col-md-2">
+                            <div class="card">
+                             <div class="d-flex justify-content-center mt-3">
+                             <a href=""><img class="rounded-circle image-fluid" src="./images/category-6.jpeg" alt=""></a>
+                             </div>
+                             <div class="card-body">
+                         <a href="" style="color: #2D2A6E;" class="text-decoration-none"><h5 class="category text-center" style="font-size: 12px;">Fresh Meat</h5></a>
+                             </div>
+                            </div>
+                        </div>
+                </div>
+                 <!--products section-->
+                <div class="container">
+                    <div class="row bg-white mt-4 pb-2 ps-1 rounded-2">
+                        <div class="col-md-6 ">
+                          <h6 class="pt-3" style="color: #4D5574; font-size: 15px;">Showing 1 - 18 of 40 Products</h6>
+                          </div>
+                          <div class="col-md-3">
+                            <div class="d-flex flex-row pt-3">
+                               <i class="fa-solid fa-bars" style="color: #4D5574;"></i>
+                                   <i class="fa-solid fa-list ms-4" style="color: #96AE00;"></i> 
+                                   <i class="fa-solid fa-bars ms-4" style="color: #4D5574;"></i>
+                                   </div>
+                            </div>
+                  <div class="col-md-3 d-flex justify-content-end pt-3"> 
+                   
+                              <a role="button" data-bs-toggle="dropdown" data-bs-auto-close="outside" href="#"
+                              class="nav-link dropdown-toggle" style="color: #4D5574; font-size: 15px;">Default sorting</a>
+                              <ul class="dropdown-menu">
+                                <li><a href="#" class="dropdown-item fw-bold" style="color: #4D5574; font-size: 14px;">Default sorting</a></li>
+                                <li><a href="#" class="dropdown-item pt-2" style="color: #4D5574; font-size: 14px;">Short popularity</a></li>
+                                <li><a href="#" class="dropdown-item pt-2" style="color: #4D5574; font-size: 14px;">Show 08</a></li>
+                                <li><a href="#" class="dropdown-item pt-2" style="color: #4D5574; font-size: 14px;">Show 20</a></li>
+                              </ul>
+                            </div>
+                            </div>
+                      <!--card section-->
+                <div class="row mt-3 mb-5 gy-3">     
+            <div class="col-md-4">
+              <div class="card">
+              <a href="./productgrid.html"><img class="w-100" src="./images/products1-min.jpeg" alt=""></a>
+            
+                <div class="card-body">
+                  <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits, Vegetables</a>
+                  <h4 class="pt-2 fs-6" style="color: #2D2A6E;"><span class="title">Laffy Taffy Laff Bites Gone Bananas - 4 Packs</span></h4>
+                  <div class="d-flex flex-row pt-2">
+                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                  </div>
+                  <div class="price d-flex flex-row pt-2">
+                  <span style="color: #EA0D42;">$56.00</span>
+                  <del style="color: #4D5574;">$19.00</del>
+                  </div>
+                  </div>
+              </div>
+              </div>
+              <div class="col-md-4">
+                <div class="card pb-2">
+                <a href="./productgrid.html"><img class="w-100" src="./images/products11-min.jpeg" alt=""></a>
+                <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-40%</span>
+                <div class="card-body">
+                    <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits</a>
+                    <h4 class="pt-2 fs-6" style="color: #2D2A6E;"><span class="title">Laffy Taffy Laff Bites Gone Bananas - 4 Packs</span></h4>
+                    <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                    <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                    <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                    <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                    <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                    </div>
+                    <div class="price d-flex flex-row ms-3">
+                    <span style="color: #EA0D42;">$56.00</span>
+                    <del style="color: #4D5574;">$19.00</del>
+                    </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                  <div class="card">
+                  <a href=""><img class="w-100" src="./images/products23-min.jpeg" alt=""></a>
+                  <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-10%</span>
+                    <div class="card-body">
+                      <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Vegetables</a>
+                      <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Laffy Taffy Laff Bites Gone Bananas - 4 Packs</span></h4>
+                      <div class="d-flex flex-row pt-2">
+                      <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                      <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                      <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                      <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                      <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                      </div>
+                      <div class="price d-flex flex-row pt-2">
+                      <span style="color: #EA0D42;">$56.00</span>
+                      <del style="color: #4D5574;">$19.00</del>
+                      </div>
+                      </div>
+                  </div>
+                  </div>
+                  <div class="col-md-4 mt-3">
+                    <div class="card">
+                   <a href="./productgrid.html"><img class="w-100" src="./images/products11-min.jpeg" alt=""></a> 
+                    <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-50%</span>
+                      <div class="card-body">
+                        <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits, Vagetables</a>
+                        <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Ginger Fresh, Whole, Organic - 250gram</span></h4>
+                        <div class="d-flex flex-row pt-2">
+                        <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                        <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                        <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                        <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                        <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                        </div>
+                        <div class="price d-flex flex-row pt-2">
+                        <span style="color: #EA0D42;">$56.00</span>
+                        <del style="color: #4D5574;">$19.00</del>
+                        </div>
+                        </div>
+                    </div>
+                    </div>
+                    <div class="col-md-4 mt-3">
+                      <div class="card">
+                      <a href="./productgrid.html"><img class="w-100" src="./images/products37-min.jpeg" alt=""></a>
+                      <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-40%</span>
+                      <span style="color: #EA0D42; background-color: #FACFD4; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 60px;">HOT</span>
+                      <div class="card-body">
+                          <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits</a>
+                          <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Laffy Taffy Laff Bites Gone Bananas - 4 Packs</span></h4>
+                          <div class="d-flex flex-row pt-2">
+                          <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                          <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                          <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                          <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                          <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                          </div>
+                          <div class="price d-flex flex-row pt-2">
+                          <span style="color: #EA0D42;">$56.00</span>
+                          <del style="color: #4D5574;">$19.00</del>
+                          </div>
+                          </div>
+                      </div>
+                      </div>
+                      <div class="col-md-4 mt-3">
+                        <div class="card">
+                          <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-50%</span>
+                          <span style="color: #EA0D42; background-color: #FACFD4; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 60px;">HOT</span>
+                         <a href="./productgrid.html"><img class="w-100" src="./images/products30-min.jpeg" alt=""></a> 
+                        <div class="card-body">
+                            <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Meat</a>
+                            <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Mangosteen Organic From VietNamese</span></h4>
+                            <div class="d-flex flex-row pt-2">
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="price d-flex flex-row pt-2">
+                            <span style="color: #EA0D42;">$56.00</span>
+                            <del style="color: #4D5574;">$19.00</del>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4 mt-3">
+                          <div class="card">
+                          <a href="./productgrid.html"><img class="w-100" src="./images/products10-min.jpeg" alt=""></a>   
+                          <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-40%</span>
+                            <div class="card-body">
+                              <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Meat</a>
+                              <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Soda Sparkling Water Maker (Rose Gold)</span></h4>
+                              <div class="d-flex flex-row pt-2">
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              </div>
+                              <div class="price d-flex flex-row pt-2">
+                              <span style="color: #EA0D42;">$56.00</span>
+                              <del style="color: #4D5574;">$19.00</del>
+                              </div>
+                              </div>
+                          </div> 
+                          </div>
+                          <div class="col-md-4 mt-3">
+                          <div class="card">
+                          <a href="./productgrid.html"><img class="w-100" src="./images/products35-min.jpeg" alt=""></a>    
+                          <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-10%</span>
+                          <div class="card-body">
+                               <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits</a>
+                                <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">HOT - Lettuce Fresh Produce Fruit Vegetables</span></h4>
+                                <div class="d-flex flex-row pt-2">
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price d-flex flex-row pt-2">
+                                <span style="color: #EA0D42;">$56.00</span>
+                                <del style="color: #4D5574;">$19.00</del>
+                                </div>
+                          </div>
+                            </div>
+                          </div>
+                            <div class="col-md-4 mt-3">
+                              <div class="card">
+                             <a href="./productgrid.html"><img class="w-100" src="./images/products14-min.jpeg" alt=""></a> 
+                              <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-90%</span>
+                              <span style="color: #EA0D42; background-color: #FACFD4; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 60px;">HOT</span>
+                                <div class="card-body">
+                               <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruit</a>
+                                  <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Soda Sparkling Water Maker (Rose Gold)</span></h4>
+                                  <div class="d-flex flex-row pt-2">
+                                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                  <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                  </div>
+                                  <div class="price d-flex flex-row pt-2">
+                                  <span style="color: #EA0D42;">$56.00</span>
+                                  <del style="color: #4D5574;">$19.00</del>
+                                  </div>
+                                  </div>
+                              </div>
+                              </div>       
+                      <div class="col-md-4 mt-3">
+                        <div class="card">
+                        <a href="./productgrid.html"><img class="w-100" src="./images/products32-min.jpeg" alt=""></a>   
+                        <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-50%</span>
+                          <div class="card-body">
+                            <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Vagetables</a>
+                            <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Ginger Fresh, Whole, Organic - 250gram</span></h4>
+                            <div class="d-flex flex-row pt-2">
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                            </div>
+                            <div class="price d-flex flex-row pt-2">
+                            <span style="color: #EA0D42;">$56.00</span>
+                            <del style="color: #4D5574;">$19.00</del>
+                            </div>
+                            </div>
+                        </div>
+                        </div>
+                        <div class="col-md-4 mt-3">
+                          <div class="card">  
+                        <a href="./productgrid.html"><img class="w-100" src="./images/products1-min.jpeg" alt=""></a>  
+                          <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-50%</span>
+                          <span style="color: #EA0D42; background-color: #FACFD4; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 60px;">HOT</span>
+                            <div class="card-body">
+                          <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits, Vagetables
+                              </a>
+                              <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title"> Mangosteen Organic From VietNamese</span></h4>
+                              <div class="d-flex flex-row pt-2">
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                              </div>
+                              <div class="price d-flex flex-row pt-2">
+                              <span style="color: #EA0D42;">$56.00</span>
+                              <del style="color: #4D5574;">$19.00</del>
+                              </div>
+                            </div>
+                          </div>
+                          </div>
+                          <div class="col-md-4 mt-3">
+                            <div class="card">
+                          <a href="./productgrid.html"><img class="w-100" src="./images/products11-min.jpeg" alt=""></a>  
+                            <span style="color: white; background-color: #12B7CE; font-size: 12px; padding: 2px 7px; position: absolute; top: 10px; left: 8px;">-40%</span>
+                              <div class="card-body">
+                                <a style="color: #4D5574; font-size: 13px;" class="text-decoration-none" href="#">Fresh Fruits
+                                </a>
+                                <h4 class="pt-2 fs-6 title" style="color: #2D2A6E;"><span class="title">Soda Sparkling Water Maker (Rose Gold)</span></h4>
+                                <div class="d-flex flex-row pt-2">
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                <i style="color: #FFB800;" class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price d-flex flex-row pt-2">
+                                <span style="color: #EA0D42;">$56.00</span>
+                                <del style="color: #4D5574;">$19.00</del>
+                                </div>
+                                </div>
+                            </div>
+                            </div>
+            </div>
+            <div class="row mt-5 pb-5 pt-3"> 
+                <div class="col-md-10 d-flex justify-content-center">
+            <ul class="list-unstyled d-flex flex-row">
+            <li><a href="./shopbanner.html" class="text-decoration-none text-white px-3 py-2 ms-2 rounded-pill" style="color: #79819C; background-color: #96AE00;">1</a></li>
+            <li><a href="./bigimage.html" class="text-decoration-none text-white px-3 py-2 ms-2 rounded-pill direction" style="color: #79819C; border: 1px solid #DCE1E8;">2</a></li>
+            <li><a href="./bigimage.html" class="text-decoration-none text-white px-3 py-2 ms-2 rounded-pill direction" style="color: #79819C; border: 1px solid #DCE1E8;">3</a></li>
+            <li><a href="./bigimage.html" class="text-decoration-none text-white px-3 py-2 ms-2 rounded-pill direction" style="color: #79819C; border: 1px solid #DCE1E8;">>></a></li>
+            </ul>
+            </div>
+            </div>
+            </div>
+                </div>                  
+    </div>
+    </div>
+    </div>
+</div>
+</div>
+    </section>
+
+<!--footer-->
+<footer>
+    <div class="footer-bg mt-5 pb-5">
+    <div class="container">
+      <div class="row">
+        <div class="col-md-12 pt-3">
+          <img class="w-100" src="./images/footer-icons.jpeg" alt="">
+        </div>
+        <div class="col-md-12">
+          <hr class="expanded" style="color: white; padding: 1px;">
+        </div>
+      </div>
+      <div class="row mt-4">
+        <div class="col-md-3">
+          <h4 class="text-white fw-light" style="font-size: 15px;">LET US HELP YOU</h4>
+          <p class="pt-4" style="color: #B0AFCC; font-size: 15px;">If you have any question, please <br>
+            contact us at <a href="Faqs.html" class="text-decoration-none"style="color: #96AE00;">support@example.com</a></p>
+            <p class="pt-4" style="color: #B0AFCC;">Social Media:</p>
+            <div class="d-flex flex-row pt-1">
+              <a href="Faqs.html" style="color: white;"><i class="fa-brands fa-facebook"></i></a>
+              <a href="Faqs.html" style="color: white;" class="ps-2"><i class="fa-brands fa-twitter"></i></a>
+              <a href="Faqs.html" style="color: white;" class="ps-2"><i class="fa-brands fa-youtube"></i></a>
+              <a href="Faqs.html" style="color: white;" class="ps-2"><i class="fa-brands fa-pinterest"></i></a>
+              <a href="Faqs.html" style="color: white;" class="ps-2"><i class="fa-brands fa-skype"></i></a>
+            </div>
+        </div>
+        <div class="col-md-3">
+          <h4 class="text-white fw-light" style="font-size: 15px;">LOOKING FOR ORFARM?</h4>
+          <p class="pt-4" style="color: #B0AFCC; font-size: 15px;">68 St. Vicent Place, Glasgow, Greater <br>
+            Newyork NH2012, UK.</p>
+            <p class="pt-4" style="color: #B0AFCC; font-size: 15px;">Monday – Friday: <span class="text-white"> 8:10 AM – 6:10 PM</span></p>
+            <p style="color: #B0AFCC; font-size: 15px;">Saturday <span class="text-white"> 10:10 AM – 6:10 PM</span></p>
+            <p style="color: #B0AFCC; font-size: 15px;">Sunday <span class="text-white">Close</span></p>
+        </div>
+        <div class="col-md-2">
+          <h4 class="text-white fw-light" style="font-size: 15px;">HOT CATEGORIES</h4>
+          <ul class="list-unstyled pt-4 lh-lg">
+            <li><a href="Faqs.html" class="text-decoration-none" style="color: #B0AFCC;">Fruits & Vegetables</a></li>
+            <li><a href="Faqs.html" class="text-decoration-none" style="color: #B0AFCC;">Dairy Products</a></li>
+            <li><a href="Faqs.html" class="text-decoration-none" style="color: #B0AFCC;">Package Foods</a></li>
+            <li><a href="Faqs.html" class="text-decoration-none" style="color: #B0AFCC;">Beverage</a></li>
+            <li><a href="Faqs.html" class="text-decoration-none" style="color: #B0AFCC;">Health & Wellness</a></li>
+          </ul>
+        </div>
+        <div class="vr" style="color: white; height: 300px; padding: 1px;"></div>
+        <div class="col-md-3 ms-3">
+          <h4 class="text-white fw-light" style="font-size: 15px;">OUR NEWSLETTER</h4>
+          <p class="pt-4 text-white" style="font-size: 15px;">Subscribe to the Orfarm mailing list to receive updates <br>
+            on new arrivals & other information.</p>
+            <form action="">
+              <div class="d-flex flex-row">
+                <i style="color: #4D5574; position: relative; left: 20px; top: 12px;" class="fa-solid fa-envelope pt-2 z-1"></i>
+              <input type="text" class="form-control py-3 px-4" style="width: 250px; font-size: 12px;" placeholder="Your email address">
+              <a href=""><button
+                type="submit"
+                class="btn p-2 z-1 text-uppercase"
+                style="
+                  --bs-btn-color: white;
+                  --bs-btn-bg: #96AE00;
+                  --bs-btn-hover-bg: #96AE00;
+                  --bs-btn-hover-color: white;
+                  --bs-btn-btn-size: 10px;
+                  --bs-btn-padding-x:5px;
+                  --bs-btn-padding-y: 13px;
+                    font-size: 12px;
+                    position: absolute;
+                   right: 160px;
+                   transform: translateY(8px);
+                "
+              >
+              subscribe
+              </button></a>
+            </div>
+            </form>
+            <form action="" class="mt-3">
+              <div class="d-flex flex-row">
+              <input type="checkbox" class="form-check-input">
+              <label for="" class="form-check-label text-white fw-light ps-2" style="font-size: 12px;">I accept terms & conditions & privacy policy.</label>
+              </div>
+            </form>
+        </div>
+      </div>
+      <hr class="expanded" style="color: white; padding: 1px; margin-top: 80px;">
+      <div class="row mt-4">
+        <div class="col-md-6 mt-3">
+          <span style="color: #B0AFCC;">Copyright © <a href="Faqs.html" class="text-decoration-none" style="color: #96AE00;">ORFARM</a>all rights reserved. Powered by <a href="Faqs.html" class="text-decoration-none" style="color: #96AE00;">ThemePure.</a></span>
+        </div>
+        <div class="col-md-6 mt-3 d-flex justify-content-end">
+          <img src="./images/footer-payment.png" alt="">
+        </div>
+      </div>
+    </div>
+    </div>
+</footer>
+
+<script
+    src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.6/dist/umd/popper.min.js"
+    integrity="sha384-oBqDVmMz9ATKxIep9tiCxS/Z9fNfEXiDAYTujMAeBAsjFuCZSmKbSSUnQlmh/jp3"
+    crossorigin="anonymous"
+  ></script>
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.min.js"
+    integrity="sha384-cuYeSxntonz0PPNlHhBs68uyIAVpIIOZZ5JqeqvYYIcEL727kskC66kF92t6Xl2V"
+    crossorigin="anonymous"
+  ></script>
+</body>
+</html>

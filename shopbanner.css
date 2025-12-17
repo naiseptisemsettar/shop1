@@ -1,0 +1,19 @@
+.shopbg{
+    background-image: url(./images/shop-bg-1.jpeg);
+  background-size: cover/center,fixed,no-repeat;
+  border: 2px solid;
+  border-radius: 10px;
+  }
+  .footer-bg{
+      background: url(./images/bg-footer.jpeg) center/cover,
+      no-repeat, fixed;
+  }
+.direction:hover{
+    background-color: #96AE00;
+}
+.title:hover{
+    color: #96AE00;
+}
+.category:hover{
+    color: #96AE00;
+}

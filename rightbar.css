@@ -1,0 +1,59 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+.image{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0,0.45)), url(./images/blog-single-1.jpeg);
+    height: 250px;
+    border: 2px solid;
+    border-radius: 10px;  
+}
+.admin:hover{
+    color: #96AE00;
+    transition: ease-out 1s;
+}
+.image3{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0,0.45)), url(./images/blog-single-3.jpeg);
+    height: 250px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+.image2{
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.45), rgba(0, 0, 0,0.45)), url(./images/blog-single-2.jpeg);
+    height: 250px;
+    border: 2px solid;
+    border-radius: 10px;
+}
+    .life:hover{
+        
+        color: #96AE00;
+        transition: ease-out 1s;
+    }
+
+        .ep:hover{
+            color: #96AE00;
+            transition: ease-out 1s;
+        }
+
+
+.tran:hover{
+    transform: scale(0.99);transition: 2 ease-out;
+}    
+.avocado:hover{
+    color: #96AE00;
+}
+.categories:hover{
+    color: #96AE00;
+}
+.footer-bg{
+    height: 1200px;
+    background: url(./fotos/WhatsApp\ Image\ 2025-02-05\ at\ 4.34.44\ PM.jpeg) center/cover,
+    no-repeat, fixed;
+}
+.next:hover{
+    color: #96AE00;
+}
+.footer-bg{
+    background: url(./images/bg-footer.jpeg) center/cover,
+    no-repeat, fixed;
+}
